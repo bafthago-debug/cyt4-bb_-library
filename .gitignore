@@ -1,0 +1,18 @@
+# IAR 编译输出与个人设置
+Debug/
+Release/
+Debug_m0_plus/
+Debug_m7_0/
+Debug_m7_1/
+settings/
+settings_m0/
+settings_m7_0/
+settings_m7_1/
+*.dep
+*.bak
+*.crun
+*.dbgdt
+*.xcl
+*.reggroups
+*.out
+*.sim
